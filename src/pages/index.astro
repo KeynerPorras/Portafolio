@@ -1,11 +1,327 @@
+
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+const projects = [
+  {
+    number: '01',
+    category: 'Campaña publicitaria',
+    title: 'Ideas que conectan',
+    description: 'Conceptualización y desarrollo de una campaña de comunicación para conectar marcas con personas.',
+    color: 'bg-[#E8A0A0]',
+    tag: 'CREATIVIDAD'
+  },
+  {
+    number: '02',
+    category: 'Social Media',
+    title: 'Contenido con propósito',
+    description: 'Estrategia de contenidos y dirección creativa para construir comunidades digitales.',
+    color: 'bg-[#B7C8A5]',
+    tag: 'DIGITAL'
+  },
+  {
+    number: '03',
+    category: 'Branding',
+    title: 'Una marca, mil historias',
+    description: 'Desarrollo de conceptos visuales y narrativas para construir identidades memorables.',
+    color: 'bg-[#C3B0D8]',
+    tag: 'BRANDING'
+  }
+];
+
+const skills = [
+  'Conceptualización creativa',
+  'Estrategia de marketing',
+  'Dirección de arte',
+  'Social Media',
+  'Copywriting',
+  'Branding',
+  'Storytelling',
+  'Comunicación de marca'
+];
 ---
 
 <Layout>
-	<Welcome />
+  <div class="min-h-screen bg-[#F8F6F0] text-[#20201E] selection:bg-[#D9FF69] selection:text-black">
+
+    <!-- NAVBAR -->
+    <header class="mx-auto flex max-w-7xl items-center justify-between px-6 py-7 md:px-12">
+      <a href="#" class="text-xl font-black tracking-tighter">
+        CREATIVE<span class="text-[#F06B46]">.</span>
+      </a>
+
+      <nav class="hidden items-center gap-8 text-sm font-medium md:flex">
+        <a href="#about" class="transition hover:text-[#F06B46]">Sobre mí</a>
+        <a href="#work" class="transition hover:text-[#F06B46]">Proyectos</a>
+        <a href="#skills" class="transition hover:text-[#F06B46]">Habilidades</a>
+        <a href="#contact" class="transition hover:text-[#F06B46]">Contacto</a>
+      </nav>
+
+      <a href="#contact"
+        class="rounded-full border border-[#20201E] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#20201E] hover:text-white">
+        Hablemos ↗
+      </a>
+    </header>
+
+    <main>
+
+      <!-- HERO -->
+      <section class="mx-auto grid max-w-7xl items-center gap-12 px-6 pb-24 pt-16 md:grid-cols-2 md:px-12 md:pb-32 md:pt-24">
+
+        <div>
+          <div class="mb-8 inline-flex items-center gap-2 rounded-full border border-[#20201E]/20 px-4 py-2 text-xs font-semibold uppercase tracking-widest">
+            <span class="h-2 w-2 rounded-full bg-[#F06B46]"></span>
+            Creative mind · Marketing & Ideas
+          </div>
+
+          <h1 class="text-6xl font-black leading-[0.95] tracking-[-0.065em] sm:text-7xl md:text-8xl">
+            Ideas que
+            <span class="block text-[#F06B46]">inspiran.</span>
+            Marcas que
+            <span class="block">conectan.</span>
+          </h1>
+
+          <p class="mt-8 max-w-md text-lg leading-relaxed text-[#65645E]">
+            Soy <strong class="text-[#20201E]">Nombre Apellido</strong>,
+            profesional de marketing y creativa publicitaria.
+            Transformo ideas en conceptos, experiencias e historias que conectan personas con marcas.
+          </p>
+
+          <div class="mt-10 flex flex-wrap gap-4">
+            <a href="#work"
+              class="rounded-full bg-[#20201E] px-7 py-4 text-sm font-semibold text-white transition hover:bg-[#F06B46]">
+              Explorar proyectos ↗
+            </a>
+
+            <a href="#about"
+              class="rounded-full border border-[#20201E]/30 px-7 py-4 text-sm font-semibold transition hover:bg-[#D9FF69]">
+              Conóceme más
+            </a>
+          </div>
+
+          <div class="mt-14 flex items-center gap-4">
+            <div class="flex -space-x-2">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-[#E8A0A0] text-sm">✳</span>
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-[#D9FF69] text-sm">✦</span>
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-[#C3B0D8] text-sm">✷</span>
+            </div>
+            <p class="text-xs font-medium text-[#65645E]">
+              Creatividad, estrategia y mucha curiosidad.
+            </p>
+          </div>
+        </div>
+
+        <!-- VISUAL COMPOSITION -->
+        <div class="relative mx-auto w-full max-w-lg">
+          <div class="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-[#D9FF69]">
+
+            <div class="absolute -right-8 -top-8 h-52 w-52 rounded-full border-[35px] border-[#F06B46]"></div>
+
+            <div class="absolute left-8 top-12 z-10 rotate-[-8deg] text-[100px] font-black leading-none tracking-tighter text-[#20201E] md:text-[130px]">
+              Be<br/>bold.
+            </div>
+
+            <div class="absolute bottom-20 left-8 right-8 z-10 rotate-[4deg] rounded-2xl bg-[#F8F6F0] p-6 shadow-xl">
+              <p class="text-xs font-bold uppercase tracking-[0.2em] text-[#F06B46]">Creative thinking</p>
+              <p class="mt-2 text-3xl font-black leading-tight tracking-tight">
+                Good ideas deserve to be seen.
+              </p>
+            </div>
+
+            <div class="absolute -bottom-10 -right-8 h-52 w-52 rounded-full bg-[#F06B46]"></div>
+
+            <div class="absolute bottom-8 right-8 z-20 flex h-20 w-20 rotate-12 items-center justify-center rounded-full bg-[#C3B0D8] text-4xl">
+              ✳
+            </div>
+
+            <div class="absolute left-8 top-[52%] z-10 text-5xl text-[#F06B46]">✳</div>
+          </div>
+
+          <div class="absolute -left-5 top-1/2 -rotate-90 rounded-full bg-[#20201E] px-5 py-2 text-xs font-bold uppercase tracking-widest text-white">
+            Creativity is everything
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="bg-[#20201E] px-6 py-24 text-[#F8F6F0] md:px-12 md:py-32">
+        <div class="mx-auto grid max-w-7xl gap-12 md:grid-cols-2">
+
+          <div>
+            <p class="mb-6 text-xs font-bold uppercase tracking-[0.25em] text-[#D9FF69]">
+              01 / Un poco sobre mí
+            </p>
+
+            <h2 class="text-5xl font-black leading-tight tracking-tighter md:text-7xl">
+              La creatividad
+              <span class="text-[#D9FF69]">es mi manera</span>
+              de ver el mundo.
+            </h2>
+          </div>
+
+          <div class="flex flex-col justify-center">
+            <p class="text-xl leading-relaxed text-white/75">
+              Me apasiona descubrir nuevas formas de comunicar, conectar
+              con las personas y transformar ideas en proyectos con identidad.
+            </p>
+
+            <p class="mt-6 leading-relaxed text-white/55">
+              Desde el pensamiento estratégico hasta la ejecución creativa,
+              disfruto cada etapa del proceso. Creo en las ideas que tienen
+              propósito, en las marcas que cuentan historias y en la creatividad
+              que genera conversaciones.
+            </p>
+
+            <a href="#contact" class="mt-9 w-fit border-b border-[#D9FF69] pb-2 text-sm font-semibold text-[#D9FF69] hover:text-white">
+              Conectemos y creemos algo increíble ↗
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="work" class="mx-auto max-w-7xl px-6 py-24 md:px-12 md:py-32">
+
+        <div class="mb-14 flex flex-wrap items-end justify-between gap-6">
+          <div>
+            <p class="mb-5 text-xs font-bold uppercase tracking-[0.25em] text-[#F06B46]">
+              02 / Selected work
+            </p>
+            <h2 class="text-5xl font-black tracking-tighter md:text-7xl">
+              Ideas en acción<span class="text-[#F06B46]">.</span>
+            </h2>
+          </div>
+
+          <p class="max-w-xs text-sm leading-relaxed text-[#65645E]">
+            Una selección de proyectos, conceptos y experiencias creativas.
+          </p>
+        </div>
+
+        <div class="grid gap-8 md:grid-cols-2">
+          {projects.map((project, index) => (
+            <article class:list={[
+              'group',
+              index === 0 ? 'md:col-span-2' : ''
+            ]}>
+
+              <div class:list={[
+                'relative flex min-h-[320px] items-center justify-center overflow-hidden rounded-[1.5rem] p-8 transition duration-500 group-hover:rounded-[3rem] md:min-h-[390px]',
+                project.color
+              ]}>
+
+                <span class="absolute left-7 top-7 text-xs font-bold tracking-widest text-[#20201E]/60">
+                  PROJECT / {project.number}
+                </span>
+
+                {index === 0 ? (
+                  <div class="text-center">
+                    <span class="text-sm font-bold uppercase tracking-[0.3em]">Ideas that matter</span>
+                    <h3 class="mt-5 text-6xl font-black tracking-tighter md:text-8xl">
+                      THINK<br/>BIG<span class="text-white">.</span>
+                    </h3>
+                  </div>
+                ) : index === 1 ? (
+                  <div class="rotate-[-8deg] rounded-2xl bg-[#20201E] p-8 text-center text-[#D9FF69] shadow-2xl transition duration-500 group-hover:rotate-0">
+                    <p class="text-xs font-bold tracking-[0.3em]">CREATE / SHARE</p>
+                    <h3 class="mt-4 text-5xl font-black tracking-tighter">SOCIAL<br/>MATTERS.</h3>
+                    <span class="mt-4 inline-block rounded-full bg-[#D9FF69] px-5 py-2 text-xs font-bold text-[#20201E]">BE SOCIAL</span>
+                  </div>
+                ) : (
+                  <div class="relative flex h-52 w-52 rotate-[-10deg] items-center justify-center rounded-full border-[18px] border-[#F8F6F0] bg-[#F06B46] shadow-xl transition duration-500 group-hover:rotate-12">
+                    <span class="text-center text-4xl font-black leading-none tracking-tighter text-white">MAKE<br/>YOUR<br/>MARK.</span>
+                  </div>
+                )}
+
+                <span class="absolute bottom-7 right-7 rounded-full bg-white/70 px-4 py-2 text-[10px] font-black tracking-widest">
+                  {project.tag}
+                </span>
+              </div>
+
+              <div class="flex flex-wrap items-start justify-between gap-4 py-6">
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-widest text-[#F06B46]">{project.category}</p>
+                  <h3 class="mt-2 text-2xl font-black tracking-tight">{project.title}</h3>
+                  <p class="mt-2 max-w-lg text-sm leading-relaxed text-[#65645E]">{project.description}</p>
+                </div>
+
+                <span class="flex h-11 w-11 items-center justify-center rounded-full border border-[#20201E]/20 transition group-hover:bg-[#20201E] group-hover:text-white">
+                  ↗
+                </span>
+              </div>
+            </article>
+          ))}
+        </div>
+
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="bg-[#D9FF69] px-6 py-24 md:px-12 md:py-32">
+        <div class="mx-auto max-w-7xl">
+
+          <p class="mb-6 text-xs font-bold uppercase tracking-[0.25em]">03 / What I do</p>
+
+          <h2 class="max-w-3xl text-5xl font-black leading-tight tracking-tighter md:text-7xl">
+            Creatividad con estrategia. Ideas con intención.
+          </h2>
+
+          <div class="mt-14 grid gap-4 sm:grid-cols-2 md:grid-cols-4">
+            {skills.map((skill, index) => (
+              <div class="flex min-h-28 items-center justify-between border-b border-[#20201E]/25 py-5">
+                <span class="max-w-[85%] text-lg font-bold tracking-tight">{skill}</span>
+                <span class="text-xl">✳</span>
+              </div>
+            ))}
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="bg-[#F8F6F0] px-6 py-28 md:px-12 md:py-36">
+        <div class="mx-auto max-w-7xl">
+
+          <p class="mb-7 text-xs font-bold uppercase tracking-[0.25em] text-[#F06B46]">
+            04 / Let's work together
+          </p>
+
+          <h2 class="max-w-5xl text-6xl font-black leading-[0.95] tracking-tighter md:text-8xl">
+            ¿Creamos algo
+            <span class="text-[#F06B46]">increíble?</span>
+          </h2>
+
+          <div class="mt-12 flex flex-wrap items-center justify-between gap-8 border-t border-[#20201E]/20 pt-8">
+            <p class="max-w-sm text-[#65645E]">
+              Siempre hay espacio para una buena idea, una conversación
+              interesante y nuevos proyectos.
+            </p>
+
+            <a href="mailto:correo@ejemplo.com"
+              class="rounded-full bg-[#20201E] px-8 py-5 text-sm font-bold text-white transition hover:bg-[#F06B46]">
+              Escríbeme un correo ↗
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#20201E] px-6 py-8 text-white md:px-12">
+      <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-5">
+        <p class="text-lg font-black tracking-tighter">
+          CREATIVE<span class="text-[#F06B46]">.</span>
+        </p>
+
+        <p class="text-xs text-white/50">
+          © {new Date().getFullYear()} Nombre Apellido · Made with creativity.
+        </p>
+
+        <a href="#" class="text-sm font-semibold hover:text-[#D9FF69]">Back to top ↑</a>
+      </div>
+    </footer>
+
+  </div>
 </Layout>
+
